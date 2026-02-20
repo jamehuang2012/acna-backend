@@ -1,0 +1,18 @@
+server:
+  host: "0.0.0.0"
+  port: 9080
+
+database:
+  host: "localhost"
+  port: 5432
+  user: "postgres"
+  password: "${DB_PASSWORD}"
+  dbname: "acna_db"
+  sslmode: "disable"
+
+jwt:
+  secret: "${JWT_SECRET}"
+  expire_hours: 720
+
+log:
+  level: "debug"
